@@ -1,7 +1,7 @@
 # Dochtlicht
 
 Ein düsteres 2D-Abenteuer über eine kleine Kerze, die einmal ein König war und der Welt ihr Licht zurückgeben will.
-Drei Kapitel: der Kerker, der Wald und die Stadt ohne Licht.
+Sieben Kapitel: der Kerker, der Wald, die Stadt ohne Licht, die Glockenmeere, die Wachsminen, der Nebelwald und der Aschenhof.
 
 ## [➜ Spiel herunterladen (Windows)](https://github.com/Buuta/dochtlicht-spiel/releases/latest/download/Dochtlicht.zip)
 
